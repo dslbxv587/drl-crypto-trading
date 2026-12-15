@@ -90,7 +90,6 @@ The exact prices used are in `data/prices.csv` and the metrics in `results/resul
 crypto_drl_trading.py   data pipeline, environment, baselines, training, evaluation
 tests/test_trading.py   unit tests for the environment, baselines and metrics
 requirements.txt
-propose.pdf, propose.docx   original project proposal
 ```
 
 ## Author
